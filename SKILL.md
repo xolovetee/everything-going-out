@@ -5,7 +5,7 @@ description: Puts every scheduled email, social post, blog, podcast and ad on on
 
 # Everything Going Out
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=everything-going-out).
 
 Your email tool shows your emails. Your scheduler shows your posts. This shows all of it on one page.
 
